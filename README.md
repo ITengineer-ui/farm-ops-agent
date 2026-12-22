@@ -46,6 +46,6 @@ The first live run *discarded* the model's note — rightly, but for three diffe
 ## Source code
 
 🔒 The source code is closed. This page describes what the product does.
-To see it at work, buy it or have it adapted to your business, [open an issue](https://github.com/ITengineer-ui/farm-ops-agent/issues/new).
+To see it at work, buy it or have it adapted to your business, message me on Telegram: [@gorlyli](https://t.me/gorlyli).
 
 (c) 2026 ITengineer-ui. All rights reserved.
